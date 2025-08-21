@@ -1,0 +1,3 @@
+Hello world! Hello again.
+This is a sample file.
+This file contains duplicate words. Hello world!
